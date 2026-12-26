@@ -166,6 +166,11 @@ cargo build --release --no-default-features --features web   # no GUI
 cargo test --all-targets
 ```
 
+## Support
+
+This is made in spare time and given away. If it is useful to you, you can
+[buy me a coffee on Ko-fi](https://ko-fi.com/pablosoage). Nothing is locked behind it.
+
 ## License
 
 MIT. The evaluation logic and attribute names come from CrystalDiskInfo 9.9.3,
